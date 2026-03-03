@@ -1,21 +1,19 @@
-# myapp
+<img width="462" height="784" alt="image" src="https://github.com/user-attachments/assets/d83aee0e-bacb-4e66-b3f6-16d9ae3c5fe0" />
+<img width="465" height="784" alt="image" src="https://github.com/user-attachments/assets/ae8c00b9-052a-4c44-9e34-5ca7fe3ee38f" />
+<img width="466" height="791" alt="image" src="https://github.com/user-attachments/assets/677e381f-f3db-4587-a210-4ada75bb93bd" />
+<img width="466" height="789" alt="image" src="https://github.com/user-attachments/assets/883b0642-d1f7-4a0b-a7f9-2fd9c88c33e1" />
+<img width="487" height="795" alt="image" src="https://github.com/user-attachments/assets/a744dd93-acda-4ad0-9853-83557d728c7b" />
+<img width="483" height="798" alt="image" src="https://github.com/user-attachments/assets/90d73142-28d0-4ad4-85f9-db76cf4544bd" />
+<img width="1209" height="784" alt="image" src="https://github.com/user-attachments/assets/73ef3337-a81c-4e81-bb9d-ae142e73495a" />
+<img width="1200" height="769" alt="image" src="https://github.com/user-attachments/assets/7a5e220e-ac8c-45de-a738-a72d9b60c9b4" />
+<img width="1192" height="762" alt="image" src="https://github.com/user-attachments/assets/125416ba-c366-4f9b-a66d-d8479b029f42" />
+<img width="1206" height="791" alt="image" src="https://github.com/user-attachments/assets/4eabc68f-0237-4171-b5ea-b85ab1a98798" />
+<img width="1198" height="788" alt="image" src="https://github.com/user-attachments/assets/c5b036ba-6824-43b8-8578-865f87ff4045" />
+<img width="1206" height="789" alt="image" src="https://github.com/user-attachments/assets/770bdfab-5ced-48e0-ba11-3cca50d7aaf1" />
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
 
 Prompt:
+
 Pantalla 1:
 Ayudame a hacer una app en dart flutter, seran 7 archivos en total y yo te dare las indicaciones para cada pantalla , el main el primer archivo sera solo para nombrar rutas, los nombres de los archivos seran: inicio.dart, registro.dart, sesion.dart, bienvenido.dart, alimentos.dart y juguetes.dart. (y pues el primero obviamente el main.dart). Estas estaran dento de una carpeta llamada pantallas.
 Indicacion para la primera pantalla:
